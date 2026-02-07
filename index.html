@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccessGo – Accessible Travel Guide</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- Skip Navigation -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header">
+  <h1>AccessGo</h1>
+  <p>Your accessible travel companion</p>
+</header>
+
+<nav aria-label="Main navigation" class="main-nav">
+  <ul>
+    <li><a href="#main-content">Home</a></li>
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+  <section id="destinations">
+  <h2>Accessible Destinations</h2>
+
+  <!-- ✅ GRID CONTAINER -->
+  <div class="cards-grid">
+
+    <div class="card">
+      <img src="assets/images/paris.avif" alt="Eiffel Tower in Paris">
+      <h3>Paris</h3>
+      <p>Wheelchair-friendly attractions and public transport.</p>
+      <button data-city="Paris">View Details</button>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/tokyo.avif" alt="Tokyo city skyline">
+      <h3>Tokyo</h3>
+      <p>Accessible metro stations and pedestrian walkways.</p>
+      <button data-city="Tokyo">View Details</button>
+    </div>
+
+  </div>
+</section>
+
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+      <label for="email">Email</label>
+      <input id="email" type="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 AccessGo</p>
+</footer>
+
+<!-- Modal -->
+<div 
+  id="modal"
+  class="modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-title"
+  aria-hidden="true">
+
+  <div class="modal-content">
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
